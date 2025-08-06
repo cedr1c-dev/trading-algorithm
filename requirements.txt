@@ -1,0 +1,6 @@
+pandas
+numpy
+sqlalchemy
+plotly
+matplotlib
+scikit-learn
